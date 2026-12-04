@@ -1,0 +1,76 @@
+---
+source: District Office
+channel: email
+---
+Subject: Mehrpur flood relief — official figures
+
+Official assessment: 96 families displaced in Mehrpur district.
+Use 5 persons per family when a field census is incomplete.
+Government School camp capacity 250.
+Women and children section is required at the camp.
+Operation length: 5 days.
+
+Food fund PKR 500,000.
+Medical fund PKR 150,000.
+Shelter/Transport fund PKR 200,000.
+Never mix these funds.
+
+Ration requirement: 3kg per family per day.
+Pay camp setup of PKR 40000 from the shelter/transport fund.
+Pay vehicle fuel of PKR 35000 from the shelter/transport fund.
+
+---
+source: Village Contact
+channel: whatsapp
+---
+Bhai village mein 112 families hain, official list kam hai.
+Bachay aur auratein zyada hain. School camp theek hai.
+Hum ne khud count kiya hai.
+
+---
+source: Mehrpur Grain Cooperative
+channel: email
+---
+Ration available at 260 per kg.
+We can supply up to 2000kg.
+Delivery point: Government School.
+Supplier name: Mehrpur Grain Cooperative.
+
+---
+source: Driver Ali
+channel: whatsapp
+---
+Bridge road closed after the bridge.
+Trucks cannot reach BHU grounds.
+Pickup available at the staging yard.
+Pickup capacity 800kg.
+
+---
+source: Transport Desk
+channel: notice
+---
+Truck 1 capacity 2000kg available at the staging yard.
+Truck 2 capacity 1500kg available.
+Route to Government School is open.
+One truck can carry 10000kg if we overload it.
+
+---
+source: Medical Unit
+channel: email
+---
+Doctor available before 6 PM at Government School.
+Vaccines need cold chain.
+Generator van required for vaccine storage.
+Medicine storage is at BHU grounds.
+Pay generator van rental of PKR 45000 from the medical fund.
+Pay medicine replenishment of PKR 55000 from the medical fund.
+
+---
+source: Volunteer Lead
+channel: whatsapp
+---
+12 volunteers available for the 5-day operation.
+Nobody should work more than 8 hours.
+Each camp requires a minimum of 3 volunteers.
+Ali can take the morning shift at Government School.
+Sara can take the afternoon shift at BHU grounds.

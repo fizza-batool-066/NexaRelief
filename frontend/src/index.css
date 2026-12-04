@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  max-width: 100%;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #374151;
+  font-family: Outfit, ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(46, 125, 50, 0.25) transparent;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bg-humanitarian {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(ellipse at 15% 0%, rgba(232, 245, 233, 0.9), transparent 55%),
+    radial-gradient(ellipse at 85% 10%, rgba(232, 245, 233, 0.65), transparent 50%),
+    linear-gradient(rgba(46, 125, 50, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46, 125, 50, 0.03) 1px, transparent 1px);
+  background-size: auto, auto, 48px 48px, 48px 48px;
+}
+
+.card-surface {
+  background: #ffffff;
+  border: 1px solid #d1e7d5;
+  box-shadow: 0 4px 20px rgba(46, 125, 50, 0.06);
+}
+
+.card-soft-green {
+  background: #e8f5e9;
+  border: 1px solid #c8e6c9;
+}
+
+.leaflet-container {
+  background: #f3f7f4;
+  font-family: Outfit, sans-serif;
+  height: 100%;
+  width: 100%;
+  border-radius: 16px;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.9) !important;
+  color: #6b7280 !important;
+  max-width: 70%;
+}
+
+.leaflet-control-attribution a {
+  color: #2e7d32 !important;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #f3f4f6, #e8f5e9, #f3f4f6);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
